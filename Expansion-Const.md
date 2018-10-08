@@ -19,7 +19,7 @@ this is a gummibaum template that replaces some constants, like REPL-FOO.
 \end{document}
 
 ```
-Then run `./gummibaum expand -file examples/tex_article.tex --const "REPL-NAME=John" --const REPL-FOO=bar`. The output:
+Then run `./gummibaum expand --file examples/tex_article.tex --const "REPL-NAME=John" --const REPL-FOO=bar`. The output:
 ```latex
 \documentclass[a4paper]{scrartcl}
 
@@ -38,8 +38,8 @@ Hello John,
 this is a gummibaum template that replaces some constants, like \textbackslash bar.
 \end{document}
 ```
-The constants should be something that does not contain LaTeX code. As you can see LaTeX special characters are escaped. To supress this behavior globally append --no-escape like so:
-`./gummibaum expand -file examples/tex_article.tex --const "REPL-NAME=John" --const "REPL-FOO=\textit{bar}" --no-escape`
+The constants should be something that does not contain LaTeX code. As you can see LaTeX special characters are escaped. To suppress this behavior globally append --no-escape like so:
+`./gummibaum expand --file examples/tex_article.tex --const "REPL-NAME=John" --const "REPL-FOO=\textit{bar}" --no-escape`
 Which yields to
 ```latex
 \documentclass[a4paper]{scrartcl}
